@@ -1,0 +1,105 @@
+<head>
+        <title>Farm fresh market</title>
+        <link rel="stylesheet" href="css/style.css">
+</head>
+<div class="header">
+        <div class="logo">Farm Fresh Market</div>
+        <input type="text" placeholder="Search Items" class="Search">
+        
+    </div>
+     <nav class="navbar">
+        <ul>
+       <li> <a href="index.html">Home</a></li>
+       <li> <a href="products.html">Products</a></li>
+       <li> <a href="farmer_login.html">Farmer Login</a></li>
+       <li> <a href="farmer_signup.html">Farmer Signup</a></li>
+       <li> <a href="customer_login.html">Customer Login</a></li>
+       <li>  <a href="customer_signup.html">Customer Singup</a></li>
+       <li> <a href="product_details.html">Product Details</a></li>
+       <li> <a href="cart.html">Cart</a></li>
+       <li> <a href="checkout.html">Check Out</a></li>
+       <li> <a href="admin_dashboard.html">Dashboard</a></li>
+       <li> <a href="fruits.html">Fruits</a></li>
+       <li><a href="vegetables.html">Vegetables</a></li>
+       </ul>
+        </nav>
+ <div class="banner-text">
+        <h1>Fresh vegetables & Fruits Direct From Farmers</h1> 
+    </div>
+
+    <div class="banner">
+        <p>Healthy | Organic | Fresh</p>
+    </div>
+    <div class="banner">
+<h2 style="text-align: center;">Vegetables </h2>
+</div> 
+<script>
+            function addToCart(name,price){
+                let cart = JSON.parse(localStorage.getItem("cart")) || [];
+                cart.push({name: name,price:price});
+                localStorage.setItem("cart",JSON.stringify(cart));
+                alert(name + " added to cart");
+            }
+        </script>
+<section class="products">
+    <div class="product">
+        <img src="images\Tomota.jpg">
+        <h3>Tomato</h3>
+        <p>₹30/kg</p>
+        <button onclick="addToCart('Tomato',30)">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="images\Onion.jpg">
+        <h3>Onion</h3>
+        <p>₹25/kg</p>
+        <button onclick="addToCart('Onion',25)">Add to cart</button>
+    
+    </div>
+    
+    
+    <div class="product">
+        <img src="images\Brinjal.jpg">
+        <h3>Brinjal</h3>
+        <p>₹25/kg</p>
+     <button onclick="addToCart('Brinjal',25)">Add to cart</button>   
+    </div>
+    <div class="product">
+        <img src="images\Cabbage.jpg">
+        <h3>Cabbage</h3>
+        <p>₹25/kg</p>
+        <button onclick="addToCart('Cabbage',25)">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="images\Carrot.jpg">
+        <h3>Carrot</h3>
+        <p>₹25/kg</p>
+        <button onclick="addToCart('Carrot',30)">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="images\Cauliflower.jpg">
+        <h3>Cauliflower</h3>
+        <p>₹15/kg</p>
+        <button onclick="addToCart('Cauliflower',15)">Add to cart</button>
+    </div>
+   
+    
+    <div class="product">
+        <img src="images\LadyFinger.jpg">
+        <h3>Lady Finger</h3>
+        <p>₹25/kg</p>
+        <button onclick="addToCart('LadyFinger',25)">Add to cart</button>
+    </div>
+    
+   
+    <div class="product">
+        <img src="images\Potato.jpg">
+        <h3>Potato</h3>
+        <p>₹25/kg</p>
+        <button onclick="addToCart('Potato',25)">Add to cart</button>
+    </div>
+    
+</section>
+<footer style="background:#1B5E20;color: white;text-align: center;padding: 15px;">
+        <p>2026 Farm fresh market</p>
+        <p>fresh vegetables & Fruits Direct From Farmers</p>
+</footer>
